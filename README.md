@@ -1,5 +1,30 @@
 # Dominion Wars Remaster
 
+> [!IMPORTANT]
+> ## Development Update — December 2026
+>
+> Active development is currently focused on the
+> [**Dominion Wars Modernizer**](https://github.com/AsusFarstrider/dominion-wars-modern).
+>
+> Much of the technical work originally developed for the Remaster,
+> including native-resolution rendering, widescreen gameplay and
+> modern Windows compatibility improvements, is being consolidated
+> into the Modernizer.
+>
+> **If you're looking to play Dominion Wars on a modern computer,
+> I recommend starting with the Modernizer.**
+>
+> The Remaster has not been abandoned. Its development is temporarily
+> paused while the Modernizer becomes the shared technical foundation
+> for both projects. Once that foundation is established, development
+> here will return to restoring and enhancing the original artwork,
+> interface, cinematics and other visual assets.
+>
+> Existing Remaster releases will remain available for those interested
+> in experimenting with the work completed so far.
+>
+> **[Visit the Dominion Wars Modernizer →](https://github.com/AsusFarstrider/dominion-wars-modern)**
+
 A faithful fan restoration of *Star Trek: Deep Space Nine – Dominion Wars* (2001),
 preserving its original QUANTUM engine, missions, gameplay and Star Trek atmosphere
 while improving presentation and addressing technical limitations. This is not a remake.
